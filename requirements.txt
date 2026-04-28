@@ -1,0 +1,37 @@
+# Core LLM & Agent framework
+langchain
+langchain-openai
+langchain-core
+openai
+
+# Stock data (free, no API key required)
+yfinance
+pandas
+
+# HTTP & API
+requests
+httpx         # async HTTP (future use)
+
+# PDF parsing (SEC filings)
+pdfplumber
+pypdf
+
+# Vector store / memory (Phase 2)
+faiss-cpu
+pinecone-client  # optional alternative to FAISS
+
+# Chat UI
+chainlit
+
+# Env management
+python-dotenv
+
+# Data handling
+pydantic
+
+# Testing
+pytest
+pytest-asyncio
+pytest-mock
+langchain_community
+langgraph.checkpoint.sqlite

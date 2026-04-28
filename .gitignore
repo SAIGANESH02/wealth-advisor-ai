@@ -1,0 +1,33 @@
+# Environment variables (contains API keys)
+.env
+
+# Python virtual environment
+myenv/
+venv/
+.venv/
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# Generated data
+faiss_store/
+conv_history.db
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Chainlit generated config
+.chainlit/
+
+# Jupyter notebooks (scratch/test)
+*.ipynb
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
